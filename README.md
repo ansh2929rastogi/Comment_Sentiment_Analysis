@@ -1,3 +1,6 @@
+# DOWNLOAD THE DATA FROM THE DRIVE LINK
+https://drive.google.com/file/d/1ScueYpDTjv6JJr5Z9_cMeAvVhzVQv7Y7/view?usp=sharing
+
 # Sentiment Analysis API (Amazon Reviews)
 
 ## 📖 Project Overview
